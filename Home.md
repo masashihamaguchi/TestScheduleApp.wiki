@@ -40,6 +40,11 @@ Welcome to the TestScheduleApp wiki!
 <p><b>◎MPAndroidChart</b><br>
 <a href="https://github.com/PhilJay/MPAndroidChart">リファレンス・ソース元（git hub）</a><br>
 <a href="http://dev.classmethod.jp/smartphone/android/mp-android-chart/">Developers.IO</a><br>
+チャートライブラリ<br>
+<br>
+<b>◎MaterialEditText</b><br>
+<a href="https://github.com/rengwuxian/MaterialEditText">Git hub</a><br>
+EditTextにモーションをつけるライブラリ<br>
 </p>
 <br>
 <h3>★記録？★</h3>
@@ -50,6 +55,3 @@ Welcome to the TestScheduleApp wiki!
 </p>
 <br>
 <br>
-<hr>
-<center>Copyright © 2017 · All Rights Reserved · Masashi.H</center>
-<hr>
