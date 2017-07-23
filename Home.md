@@ -45,6 +45,17 @@ Welcome to the TestScheduleApp wiki!
 <b>◎MaterialEditText</b><br>
 <a href="https://github.com/rengwuxian/MaterialEditText">Git hub</a><br>
 EditTextにモーションをつけるライブラリ<br>
+<br>
+<b>◆実装中・実装エラー◆</b><br>
+<b>◎ArrayPagerAdapter</b><br>
+<a href="https://github.com/takaaki7/ArrayPagerAdapter">Git hub</a><br>
+<a href="http://qiita.com/takaaki7/items/9f135eb9e52625eb206e">Qiita</a><br>
+ViewPagerを動的に増減させるためのライブラリ<br>
+<br>
+<b>◎MaterialDesignLibrary</b><br>
+<a href="https://github.com/navasmdc/MaterialDesignLibrary">Git hub</a><br>
+<a href="http://qiita.com/briete/items/a06155fb5866e4294a0f">Qiita</a><br>
+デザインのためのライブラリ<br>
 </p>
 <br>
 <h3>★記録？★</h3>
