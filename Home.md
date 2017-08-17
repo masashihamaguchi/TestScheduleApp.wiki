@@ -6,10 +6,14 @@ Welcome to the TestScheduleApp wiki!
 <img src="https://raw.github.com/wiki/Masashi777/TestScheduleApp/images/Android.ico" height="50px" align="left"><b><font size="5">Road to アプリ甲子園</font></b>　笑<br>
 アプリ全体の概要、進めてく方向とアプリ内のことで記録しておかないといけないことはここに書いておきます。<br>
 <br>
+
+
 <h3>★To Meetan★</h3>
 <p>近いうちにアプリのプロトタイピングの絵を載せときます。<br>
 </p>
 <br>
+
+
 <h3>★全体のマイルストーン★</h3>
 <p>◎大まかなよてい<br>
 <br>
@@ -35,7 +39,29 @@ Welcome to the TestScheduleApp wiki!
 録画までにビジュアル重視？で中身は9月になってからでもOK?<br>
 <br>
 なにかおかしいところとかあったら言ってください。<br>
+</p><br>
+
+
+<h3>アプリの構想</h3>
+<p></p>まだまだ試行錯誤中…<br>
 <br>
+◎HomeActivity<br>
+<img src="https://raw.github.com/wiki/Masashi777/TestScheduleApp/images/HomeActivity.jpg" width="100%"><br>
+全体のデザイン<br>
+データの読み書き<br>
+<br>
+◎MakeActivity<br>
+<img src="https://raw.github.com/wiki/Masashi777/TestScheduleApp/images/HomeActivity.jpg" width="100%"><br>
+データ構造の改善<br>
+入力の仕組みの改善<br>
+<br>
+◎ScheduleActivity<br>
+<img src="https://raw.github.com/wiki/Masashi777/TestScheduleApp/images/HomeActivity.jpg" width="100%"><br>
+表示形式をどうわけるか？どんな表示にするか？<br>
+<br>
+</p><br>
+
+
 <h3>★使ってる外部ライブラリ★</h3>
 <p><b>◎MPAndroidChart</b><br>
 <a href="https://github.com/PhilJay/MPAndroidChart">リファレンス・ソース元（git hub）</a><br>
@@ -58,6 +84,8 @@ ViewPagerを動的に増減させるためのライブラリ<br>
 デザインのためのライブラリ<br>
 </p>
 <br>
+
+
 <h3>★記録？★</h3>
 <p>ほんとは違うけどとりあえずここに<br>
 <br>
