@@ -42,7 +42,7 @@ Welcome to the TestScheduleApp wiki!
 </p><br>
 
 
-<h3>アプリの構想</h3>
+<h3>★アプリの構想★</h3>
 <p></p>まだまだ試行錯誤中…<br>
 <br>
 ◎HomeActivity<br>
